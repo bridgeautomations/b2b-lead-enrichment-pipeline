@@ -1,0 +1,4 @@
+*.csv
+seen_emails.txt
+__pycache__/
+.DS_Store
